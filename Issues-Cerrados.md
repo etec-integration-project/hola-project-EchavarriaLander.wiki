@@ -1,5 +1,17 @@
 # Issues Cerrados - Servicio MercadoPago
 
+## #9: version final
+**Creado:** 2025-03-25T13:09:15+00:00
+**Cerrado:** 2025-03-25T13:09:41+00:00
+
+**Milestone:** StartUp
+
+**Labels:** wontfix
+
+Sin descripción
+
+---
+
 ## #8: Porfa
 **Creado:** 2025-03-25T13:07:56+00:00
 **Cerrado:** 2025-03-25T13:08:04+00:00
